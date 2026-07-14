@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "My First Extension",
+  "version": "1.1",
+  "description": "An extension that listens to my website.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "scripting",
+    "tabs"
+  ],
+   "host_permissions": [
+    "https://codeforces.com/*"
+  ],
+
+  "externally_connectable": {
+    "matches": [
+      "http://localhost/*" 
+    ]
+  }
+}
